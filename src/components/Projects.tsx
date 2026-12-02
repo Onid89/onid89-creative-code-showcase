@@ -10,6 +10,15 @@ import { useLanguage } from "@/context/LanguageContext";
 // Project data with translation keys
 const projects = [
   {
+    titleKey: "projects.agentLab.title",
+    descriptionKey: "projects.agentLab.desc",
+    featuresKey: "projects.agentLab.features",
+    image: "/images/dino-agent-lab-cover.svg",
+    tags: ["React", "TypeScript", "Vite", "Tailwind CSS", "Docker", "Express", "SQLite", "n8n", "Automation", "Interactive Simulation"],
+    github: "https://github.com/Onid89/dino-agent-lab-demo",
+    demo: "https://dino-agent-lab-demo.vercel.app/"
+  },
+  {
     titleKey: "projects.dino.title",
     descriptionKey: "projects.dino.desc",
     image: "/images/dino-job-assistant-sharp.webp",
