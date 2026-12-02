@@ -141,6 +141,22 @@ const translations: Translations = {
     de: 'Deutsch',
     it: 'Tedesco'
   },
+  // Dino Agent Lab — operational project and separate public simulation
+  'projects.agentLab.title': {
+    en: 'Dino Agent Lab — AI Automation & Agent Orchestration',
+    de: 'Dino Agent Lab — KI-Automatisierung & Agenten-Orchestrierung',
+    it: 'Dino Agent Lab — Automazione AI e orchestrazione di agenti'
+  },
+  'projects.agentLab.desc': {
+    en: 'A personal engineering project exploring automation, service integration and system monitoring. The original platform combines a React/TypeScript dashboard with Express, SQLite, Docker, n8n and private Telegram controls. The public demo is a separate, browser-only interactive simulation with fictional data, not a live AI agent system.',
+    de: 'Ein persönliches Softwareprojekt zu Automatisierung, Systemintegration und Monitoring. Die ursprüngliche Plattform verbindet ein React-/TypeScript-Dashboard mit Express, SQLite, Docker, n8n und privater Telegram-Steuerung. Die öffentliche Demo ist eine separate interaktive Browsersimulation mit fiktiven Daten – kein echtes KI-Agentensystem.',
+    it: 'Un progetto personale di ingegneria software dedicato ad automazione, integrazione di servizi e monitoraggio. La piattaforma originale combina una dashboard React/TypeScript con Express, SQLite, Docker, n8n e controlli Telegram privati. La demo pubblica è una simulazione interattiva separata, eseguita nel browser con dati fittizi, non un sistema di agenti AI reali.'
+  },
+  'projects.agentLab.features': {
+    en: 'Explore simulated agent pipelines, n8n-style workflows, health and recovery scenarios, execution history and a Telegram command preview. Responsive interface in English, German and Italian.',
+    de: 'Entdecke simulierte Agenten-Pipelines, n8n-ähnliche Workflows, Monitoring- und Recovery-Szenarien, den Ausführungsverlauf sowie eine Telegram-Befehlsvorschau. Responsive Benutzeroberfläche auf Englisch, Deutsch und Italienisch.',
+    it: 'Esplora pipeline di agenti simulate, workflow in stile n8n, scenari di monitoraggio e ripristino, cronologia delle esecuzioni e anteprima dei comandi Telegram. Interfaccia responsive in inglese, tedesco e italiano.'
+  },
   // Dino Job Assistant public demo
   'projects.dino.title': {
     en: 'Dino Job Assistant — Interactive Demo',
